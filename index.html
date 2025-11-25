@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Галерея-слайдер с HTML-слайдами</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Галерея изображений</h1>
+        
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Горный пейзаж">
+                    <div class="image-caption">Горный пейзаж</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Лесная тропа">
+                    <div class="image-caption">Лесная тропа</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Медведи в природе">
+                    <div class="image-caption">Медведи в природе</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Морские скалы">
+                    <div class="image-caption">Морские скалы</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Городской вид">
+                    <div class="image-caption">Городской вид</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Осенний лес">
+                    <div class="image-caption">Осенний лес</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Заснеженные горы">
+                    <div class="image-caption">Заснеженные горы</div>
+                </div>
+                <div class="slide">
+                    <img src="https://avatars.mds.yandex.net/i?id=ac607ce1d2fab58317c5ad3c2d312266_l-5480701-images-thumbs&n=13" alt="Исторический замок">
+                    <div class="image-caption">Исторический замок</div>
+                </div>
+            </div>
+            
+            <button class="btn btn-prev">&#10094;</button>
+            <button class="btn btn-next">&#10095;</button>
+        </div>
+        
+        <div class="pager">
+            <div class="pager-text">Страница <span id="current-page">1</span> из <span id="total-pages">3</span></div>
+            <div class="pager-dots">
+                <!-- Точки пейджера будут добавлены через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
